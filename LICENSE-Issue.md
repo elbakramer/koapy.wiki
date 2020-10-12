@@ -3,7 +3,9 @@
 디펜던시로 추가한것들중에 아래 라이브러리들이 GPLv3 를 따른다는게 문제다
 
 * backtrader
-* ~matplotlib~ (False positive 인 듯..)
+* ~matplotlib~
+  * False positive 인 듯.. PSF 에 기반한 별도 라이선스이며 BSD-like 라고 되어있다.
+  * https://matplotlib.org/3.3.1/users/license.html
 * PyQt5
 
 GPLv3 에 따르면 해당 라이브러리를 포함하는 프로그램 또한 GPLv3 를 따라야 하는데, 나는 MIT License 로 되어있어서 원칙상 GPLv3 에 위배된다. 이걸 누군가는 GPL 감염이라니 암이라니 한다는데 한편으론 이해가 된다.
