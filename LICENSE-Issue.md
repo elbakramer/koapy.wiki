@@ -4,7 +4,7 @@
 
 * backtrader
 * ~matplotlib~
-  * False positive 인 듯.. PSF 에 기반한 별도 라이선스이며 BSD-like 라고 되어있다.
+  * False positive 인 듯.. PSF 에 기반한 별도 라이선스이며 BSD-like 이다.
   * https://matplotlib.org/3.3.1/users/license.html
 * PyQt5
 
