@@ -35,3 +35,9 @@ GPLv3 내용상 정확히는 Python 에서는 import 해서 사용하는 경우�
 이와는 별개로 MIT License 보다는 Apache 2.0 이 더 나은 옵션이라고 한다.
 
 MIT 에는 특허와 관련해 명시적인 언급이 없고 Apahce 는 있기 때문이라는데, MIT 의 경우 원작자가 소스코드를 공개해놓고 2차 창작물에 대한 특허권 소송을 넣는 더러운 짓을 할 수 있기 때문임.
+
+---
+
+* PyQt5 는 tray application 을 더 이상 못 보여준다는 점을 포기한다면 더 하위 레벨의 API 를 써서 core 기능은 유지할 수 있을 듯 하다.
+  * http://egloos.zum.com/mcchae/v/11296102
+* backtrader 는... 그냥 다른거 쓰거나 아예 직접?! 만들어야 겠음
