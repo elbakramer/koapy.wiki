@@ -38,6 +38,7 @@ MIT 에는 특허와 관련해 명시적인 언급이 없고 Apahce 는 있기 �
 
 ---
 
-* PyQt5 는 tray application 을 더 이상 못 보여준다는 점을 포기한다면 더 하위 레벨의 API 를 써서 core 기능은 유지할 수 있을 듯 하다.
+* PyQt5 는 더 하위 레벨의 API 를 써서 core 기능은 유지할 수 있을 듯 하다.
   * http://egloos.zum.com/mcchae/v/11296102
+  * 대신 PyQt5 를 못쓰기 때문에 더 이상 tray application 못 보여준다..
 * backtrader 는... 그냥 다른거 쓰거나 아예 직접?! 만들어야 겠음
